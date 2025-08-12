@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome to the emoji emotion world</h1>
+    <div>Emojis help us communicate our feelings</div>
+    <div>Select an emoji that represents your emotion right now.</div>
+    <div>Select an emoji from below (select only one emoji):</div>
+
+
+<form action="/submit" method="get">
+  <div class="cards-container">
+  <input type="radio" id="card1" name="emoji-card" value="😊" hidden>
+  <label for="card1" class="card">
+    <span>😊</span>
+  </label>
+
+  <input type="radio" id="card2" name="emoji-card" value="😂" hidden>
+  <label for="card2" class="card">
+    <span>😂</span>
+  </label>
+
+  <input type="radio" id="card3" name="emoji-card" value="😎" hidden>
+  <label for="card3" class="card">
+    <span>😎</span>
+  </label>
+</div>
+  <button type="submit" name="submitBtn">Submit</button>
+</form>
+
+</body>
+</html>
